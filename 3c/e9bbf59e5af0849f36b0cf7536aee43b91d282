@@ -1,0 +1,19 @@
+README.md
+  s_edd04d2bf436ed::t_338c1cee12a868 273-276
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.5",
+  "base_commit_sha": "3ce9bbf59e5af0849f36b0cf7536aee43b91d282",
+  "prompts": {},
+  "sessions": {
+    "s_edd04d2bf436ed": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "25ccac4b-6a08-40a2-b597-43f523a96cc6",
+        "model": "unknown"
+      },
+      "human_author": "Ivan Murzak <Ivan.D.Murzak@gmail.com>"
+    }
+  }
+}
